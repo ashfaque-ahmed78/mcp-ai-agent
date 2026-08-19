@@ -1,5 +1,7 @@
-.env
+@"
 .venv/
-venv/
 __pycache__/
+.env
+.streamlit/secrets.toml
 *.pyc
+"@ | Out-File -Encoding utf8 .gitignore
